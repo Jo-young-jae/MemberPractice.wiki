@@ -1,4 +1,5 @@
 create table members(
+     seq number not null,
       id varchar(20) primary key,
       pw varchar(20) not null,
       name varchar(20) not null,
