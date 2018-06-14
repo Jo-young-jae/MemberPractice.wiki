@@ -1,5 +1,6 @@
 create table board_test(
             seq number not null,
+            title varchar(100) not null,
             no varchar(20) primary key,
             contents varchar(1000) not null,
             writer varchar(20) not null,
